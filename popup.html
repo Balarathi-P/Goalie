@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Goalie - Focus Quest</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <div class="device">
+      <header class="device-header">
+        <div class="brand">
+          <p class="eyebrow">DAILY FOCUS SYSTEM</p>
+          <h1>GOALIE</h1>
+          <p class="subtitle">STAY ON THE QUEST</p>
+        </div>
+        <div class="mascot-frame">
+          <svg
+            id="mascot"
+            class="mascot"
+            data-state="idle"
+            viewBox="0 0 16 16"
+            role="img"
+            aria-label="Idle guardian"
+          >
+            <path
+              class="guardian-body"
+              d="M5 1h6v1h2v2h2v8h-2v2h-2v1H5v-1H3v-2H1V4h2V2h2z"
+            />
+            <path class="guardian-mark" d="M7 1h2v2H7zM2 5h2v2H2zM12 5h2v2h-2z" />
+            <g class="face face-idle">
+              <path class="face-light" d="M4 5h8v6H4z" />
+              <path class="face-dark eyes" d="M5 7h2v2H5zM9 7h2v2H9z" />
+              <path class="face-dark blink-eyes" d="M5 8h2v1H5zM9 8h2v1H9z" />
+              <path class="face-dark" d="M7 10h2v1H7z" />
+            </g>
+            <g class="face face-focused">
+              <path class="face-light" d="M4 5h8v6H4z" />
+              <path class="face-dark" d="M5 7h2v2H5zM9 7h2v2H9zM6 10h4v1H6z" />
+              <path class="face-mark" d="M2 2h2v1H2zM12 2h2v1h-2z" />
+            </g>
+            <g class="face face-encouraging">
+              <path class="face-light" d="M4 5h8v6H4z" />
+              <path class="face-dark" d="M5 6h2v2H5zM9 6h2v2H9zM6 9h4v1H6zM7 10h2v1H7z" />
+              <path class="face-mark" d="M2 3h1v2H2zM13 3h1v2h-1zM7 0h2v1H7z" />
+            </g>
+            <g class="face face-happy">
+              <path class="face-light" d="M4 5h8v6H4z" />
+              <path class="face-dark" d="M5 7h1v1H5zM6 6h1v1H6zM9 7h1v1H9zM10 6h1v1h-1zM6 9h4v1H6zM7 10h2v1H7z" />
+              <path class="face-mark" d="M1 2h2v1H1zM13 2h2v1h-2zM7 0h2v1H7z" />
+            </g>
+            <g class="face face-celebrating">
+              <path class="face-light" d="M4 5h8v6H4z" />
+              <path class="face-dark" d="M5 7h2v2H5zM9 7h2v2H9zM6 10h4v1H6z" />
+              <path class="face-mark sparkles" d="M7 0h2v2H7zM1 1h2v2H1zM13 1h2v2h-2zM2 13h2v2H2zM12 13h2v2h-2z" />
+            </g>
+            <g class="face face-concerned">
+              <path class="face-light" d="M4 5h8v6H4z" />
+              <path class="face-dark" d="m5 7 1-1 1 1-1 1zM9 7l1-1 1 1-1 1zM7 10h2v1H7z" />
+              <path class="face-mark" d="M2 12h2v2H2zM12 12h2v2h-2z" />
+            </g>
+            <g class="face face-disappointed">
+              <path class="face-light" d="M4 5h8v6H4z" />
+              <path class="face-dark" d="M5 8h2v1H5zM9 8h2v1H9zM6 10h4v1H6zM5 11h1v1H5zM10 11h1v1h-1z" />
+              <path class="face-mark" d="M1 11h1v2H1zM14 11h1v2h-1z" />
+            </g>
+            <g class="face face-sleeping">
+              <path class="face-light" d="M4 5h8v6H4z" />
+              <path class="face-dark" d="M5 8h2v1H5zM9 8h2v1H9zM7 10h2v1H7z" />
+              <path class="face-mark sleep-z" d="M12 1h3v1h-1v1h-1v1h2v1h-3V4h1V3h1V2h-2z" />
+            </g>
+          </svg>
+        </div>
+      </header>
+
+      <div id="status-strip" class="status-strip" aria-live="polite">
+        <span class="status-lamp" aria-hidden="true"></span>
+        <span id="mascot-status">BOOTING...</span>
+        <span class="status-version">2-BIT / 01</span>
+      </div>
+
+      <main>
+        <section class="panel mission-panel" aria-labelledby="mission-heading">
+          <div class="panel-heading mission-heading">
+            <h2 id="mission-heading">CURRENT MISSION</h2>
+            <div class="mission-heading-actions">
+              <span id="mission-badge" class="badge">LOADING</span>
+              <button
+                id="add-mission-button"
+                class="button icon-button"
+                type="button"
+                aria-label="Add or replace mission"
+                title="Add or replace mission"
+              >+</button>
+            </div>
+          </div>
+          <div id="active-goal" class="mission-content" aria-live="polite">
+            <p class="empty-state">Loading active mission...</p>
+          </div>
+          <div id="replace-confirmation" class="mission-editor" hidden>
+            <p>Delete the current mission and start a new one?</p>
+            <div class="mission-editor-actions">
+              <button id="confirm-replace-button" class="button button-primary" type="button">
+                DELETE &amp; CONTINUE
+              </button>
+              <button id="cancel-replace-button" class="button button-secondary" type="button">
+                CANCEL
+              </button>
+            </div>
+          </div>
+          <form id="goal-form" class="mission-editor" hidden>
+            <label for="goal-input">WHAT IS YOUR NEW MISSION?</label>
+            <textarea
+              id="goal-input"
+              maxlength="1000"
+              required
+              placeholder="What do you want to work on today?"
+            ></textarea>
+            <label for="model-input">OLLAMA MODEL</label>
+            <input id="model-input" value="qwen3:0.6b" required>
+            <div class="mission-editor-actions">
+              <button id="generate-button" class="button button-primary" type="submit">
+                CREATE MISSION
+              </button>
+              <button id="cancel-form-button" class="button button-secondary" type="button">
+                CANCEL
+              </button>
+            </div>
+          </form>
+          <div class="mission-actions">
+            <button id="clear-button" class="button button-secondary" type="button" disabled>
+              CLEAR MISSION
+            </button>
+            <button id="complete-button" class="button button-complete" type="button" hidden>
+              MARK MISSION COMPLETE
+            </button>
+          </div>
+          <p id="status" class="message" role="status" aria-live="polite"></p>
+          <p class="privacy-note">GOALIE STORES ACTIVITY LOCALLY. PAGE TEXT IS NOT SAVED.</p>
+        </section>
+
+        <section class="panel current-page-panel" aria-labelledby="current-page-heading">
+          <div class="panel-heading">
+            <h2 id="current-page-heading">CURRENT PAGE</h2>
+            <span id="current-page-status" class="badge">WAITING</span>
+          </div>
+          <div id="current-page" class="current-page-content" aria-live="polite">
+            <p class="empty-state">Waiting for the active page...</p>
+          </div>
+          <p class="access-note">IRRELEVANT PAGES SHOW A CONTINUABLE OVERLAY AFTER ANALYSIS.</p>
+        </section>
+
+        <section class="panel stats-panel" aria-labelledby="stats-heading">
+          <div class="panel-heading">
+            <h2 id="stats-heading">FOCUS STATS</h2>
+            <span class="badge">EST. FOCUSED TIME</span>
+          </div>
+          <div class="stats-grid">
+            <div class="stat">
+              <div class="stat-line"><span>ON QUEST</span><strong id="relevant-time">--</strong></div>
+              <div class="meter" role="progressbar" aria-label="Relevant browsing time" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <span id="relevant-meter" class="meter-fill meter-relevant"></span>
+              </div>
+            </div>
+            <div class="stat">
+              <div class="stat-line"><span>OFF QUEST</span><strong id="irrelevant-time">--</strong></div>
+              <div class="meter" role="progressbar" aria-label="Irrelevant browsing time" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <span id="irrelevant-meter" class="meter-fill meter-irrelevant"></span>
+              </div>
+            </div>
+            <div class="stat">
+              <div class="stat-line"><span>UNCERTAIN</span><strong id="uncertain-time">--</strong></div>
+              <div class="meter" role="progressbar" aria-label="Uncertain browsing time" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <span id="uncertain-meter" class="meter-fill meter-uncertain"></span>
+              </div>
+            </div>
+            <div class="stat stat-total">
+              <div class="stat-line"><span>TOTAL TIME</span><strong id="total-time">--</strong></div>
+              <p id="visit-count" class="stat-note">0 PAGE VISITS</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel activity-panel" aria-labelledby="activity-heading">
+          <div class="panel-heading">
+            <h2 id="activity-heading">RECENT ACTIVITY</h2>
+            <span class="badge">LAST 5</span>
+          </div>
+          <ul id="recent-list" class="activity-list" aria-live="polite">
+            <li class="empty-state">Loading activity...</li>
+          </ul>
+        </section>
+
+      </main>
+      <footer class="device-footer">PRESS ON. KEEP YOUR PROMISE.</footer>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

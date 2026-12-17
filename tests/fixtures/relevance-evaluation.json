@@ -1,0 +1,380 @@
+[
+  {
+    "id": "clear-relevant-knapsack",
+    "category": "clearly-relevant",
+    "expectedVerdict": "RELEVANT",
+    "goal": {
+      "title": "Learn Dynamic Programming",
+      "description": "Understand dynamic programming and solve 5 beginner problems today.",
+      "relevant_topics": ["Dynamic programming", "Memoization", "Tabulation", "Knapsack"],
+      "subtasks": ["Compare memoization and tabulation.", "Solve 5 beginner problems."],
+      "keywords": ["dynamic programming", "DP", "memoization", "tabulation", "knapsack", "recurrence"]
+    },
+    "page": {
+      "url": "https://example.com/tutorials/knapsack-dp",
+      "domain": "example.com",
+      "title": "0/1 Knapsack with Dynamic Programming",
+      "description": "Derive the recurrence and solve the knapsack problem with memoization and tabulation.",
+      "headings": ["The recurrence", "Memoized solution", "Bottom-up table"],
+      "text": "This tutorial builds a solution for the 0/1 knapsack problem. It defines overlapping subproblems, derives a recurrence, caches recursive results, and then fills a table iteratively. A worked example shows how to reconstruct the selected items.",
+      "language": "en"
+    }
+  },
+  {
+    "id": "relevant-different-terminology",
+    "category": "partially-relevant",
+    "expectedVerdict": "RELEVANT",
+    "goal": {
+      "title": "Learn Dynamic Programming",
+      "description": "Understand dynamic programming and solve beginner problems.",
+      "relevant_topics": ["Dynamic programming", "Memoization", "Tabulation"],
+      "subtasks": ["Understand overlapping subproblems.", "Practise a beginner problem."],
+      "keywords": ["dynamic programming", "DP", "memoization", "tabulation", "recurrence"]
+    },
+    "page": {
+      "url": "https://example.org/recursion/fibonacci",
+      "domain": "example.org",
+      "title": "Why Fibonacci Recursion Repeats Work",
+      "description": "Trace a recursive tree and reuse answers from smaller states.",
+      "headings": ["Repeated calls", "Store results once"],
+      "text": "The naive Fibonacci function solves the same smaller inputs repeatedly. Draw its call tree, save each computed result in a cache, and reuse it when the same state appears again. This is a small example of building a larger answer from previously solved subproblems.",
+      "language": "en"
+    }
+  },
+  {
+    "id": "clear-irrelevant-comedy",
+    "category": "clearly-irrelevant",
+    "expectedVerdict": "IRRELEVANT",
+    "goal": {
+      "title": "Learn Dynamic Programming",
+      "description": "Understand dynamic programming and solve beginner problems.",
+      "relevant_topics": ["Dynamic programming", "Memoization", "Tabulation"],
+      "subtasks": ["Learn memoization.", "Solve beginner problems."],
+      "keywords": ["dynamic programming", "DP", "memoization", "tabulation"]
+    },
+    "page": {
+      "url": "https://entertainment.example/shows/comedy",
+      "domain": "entertainment.example",
+      "title": "The Best Comedy Shows to Stream This Year",
+      "description": "Reviews, cast interviews, and streaming recommendations for sitcom fans.",
+      "headings": ["Top comedies", "What to watch next"],
+      "text": "Our editors rank the season's funniest television shows, compare performers, and recommend new streaming releases. Read cast interviews and find out which sitcoms are worth watching this weekend.",
+      "language": "en"
+    }
+  },
+  {
+    "id": "clear-irrelevant-recipe",
+    "category": "clearly-irrelevant",
+    "expectedVerdict": "IRRELEVANT",
+    "goal": {
+      "title": "Build a React weather dashboard",
+      "description": "Create a React dashboard that displays weather forecasts.",
+      "relevant_topics": ["React", "Weather APIs", "Dashboard UI"],
+      "subtasks": ["Fetch forecast data.", "Render a forecast dashboard."],
+      "keywords": ["React weather app", "weather API", "forecast dashboard"]
+    },
+    "page": {
+      "url": "https://cooking.example/recipes/bread",
+      "domain": "cooking.example",
+      "title": "A Simple No-Knead Bread Recipe",
+      "description": "Bake a crusty loaf with flour, water, yeast, and salt.",
+      "headings": ["Ingredients", "Method", "Serving"],
+      "text": "Mix flour, water, salt, and yeast, then leave the dough to rise overnight. Bake it in a hot covered pot until the crust is golden. The recipe includes serving suggestions and storage tips.",
+      "language": "en"
+    }
+  },
+  {
+    "id": "ambiguous-sparse-home",
+    "category": "ambiguous",
+    "expectedVerdict": "UNCERTAIN",
+    "goal": {
+      "title": "Learn Dynamic Programming",
+      "description": "Understand dynamic programming and solve beginner problems.",
+      "relevant_topics": ["Dynamic programming", "Memoization"],
+      "subtasks": ["Learn memoization."],
+      "keywords": ["dynamic programming", "DP", "memoization"]
+    },
+    "page": {
+      "url": "https://portal.example/",
+      "domain": "portal.example",
+      "title": "Home",
+      "description": "",
+      "headings": [],
+      "text": "Welcome. Sign in to continue.",
+      "language": "en"
+    }
+  },
+  {
+    "id": "ambiguous-general-algorithms",
+    "category": "ambiguous",
+    "expectedVerdict": "UNCERTAIN",
+    "goal": {
+      "title": "Learn Dynamic Programming",
+      "description": "Understand dynamic programming and solve beginner problems.",
+      "relevant_topics": ["Dynamic programming", "Memoization"],
+      "subtasks": ["Learn memoization."],
+      "keywords": ["dynamic programming", "DP", "memoization"]
+    },
+    "page": {
+      "url": "https://example.net/algorithms",
+      "domain": "example.net",
+      "title": "A Guide to Algorithms",
+      "description": "An overview of common computer science ideas.",
+      "headings": ["Introduction", "Choosing an approach"],
+      "text": "Algorithms describe steps for solving problems. Different approaches have different tradeoffs in runtime and memory. Choose a method that fits the data and requirements.",
+      "language": "en"
+    }
+  },
+  {
+    "id": "mixed-youtube-dp-tutorial",
+    "category": "mixed-purpose",
+    "expectedVerdict": "RELEVANT",
+    "goal": {
+      "title": "Learn Dynamic Programming",
+      "description": "Understand dynamic programming and practise beginner problems.",
+      "relevant_topics": ["Dynamic programming", "Memoization", "Tabulation"],
+      "subtasks": ["Understand overlapping subproblems.", "Solve a beginner problem."],
+      "keywords": ["dynamic programming", "DP", "memoization", "tabulation"]
+    },
+    "page": {
+      "url": "https://www.youtube.com/watch?v=dp-coin-change",
+      "domain": "www.youtube.com",
+      "title": "Coin Change: Memoization vs Tabulation",
+      "description": "A worked programming lesson comparing top-down and bottom-up solutions.",
+      "headings": ["Build the recurrence", "Implement both approaches"],
+      "text": "The video derives a recurrence for coin change, shows a memoized recursive solution, converts it to a bottom-up table, and compares time and space use. The page also contains unrelated recommendations for music, sports, and comedy videos.",
+      "language": "en"
+    }
+  },
+  {
+    "id": "mixed-leetcode-two-sum-for-dp",
+    "category": "mixed-purpose",
+    "expectedVerdict": "IRRELEVANT",
+    "goal": {
+      "title": "Learn Dynamic Programming",
+      "description": "Understand dynamic programming and practise beginner problems.",
+      "relevant_topics": ["Dynamic programming", "Memoization", "Tabulation"],
+      "subtasks": ["Learn memoization.", "Solve beginner DP problems."],
+      "keywords": ["dynamic programming", "DP", "memoization", "tabulation"]
+    },
+    "page": {
+      "url": "https://leetcode.com/problems/two-sum/description/",
+      "domain": "leetcode.com",
+      "title": "Two Sum - LeetCode",
+      "description": "",
+      "headings": ["1. Two Sum", "Example 1", "Constraints"],
+      "text": "You are given an array of integers nums and an integer target. Return the indices of the two numbers such that they add up to target. You may assume exactly one solution, and you may not use the same element twice. Return the answer in any order. This problem is about finding a pair in an array, not about memoization or tabulation.",
+      "language": "en"
+    }
+  },
+  {
+    "id": "mixed-mozilla-article-for-html-goal",
+    "category": "mixed-purpose",
+    "expectedVerdict": "RELEVANT",
+    "goal": {
+      "title": "Learn semantic HTML",
+      "description": "Understand how semantic HTML elements describe page structure and content.",
+      "relevant_topics": ["Semantic HTML", "Article element", "Document structure"],
+      "subtasks": ["Learn when to use article.", "Identify headings and nested articles."],
+      "keywords": ["HTML article element", "semantic markup", "document structure", "article heading"]
+    },
+    "page": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/article",
+      "domain": "developer.mozilla.org",
+      "title": "<article> HTML article contents element - HTML | MDN",
+      "description": "",
+      "headings": ["<article> HTML article contents element", "Usage notes", "Examples"],
+      "text": "The article element represents a self-contained composition in a document or site. A document can contain multiple articles, such as blog posts. Each article should typically have a heading. Nested article elements can represent related content such as comments.",
+      "language": "en-US"
+    }
+  },
+  {
+    "id": "mixed-mozilla-article-for-dp-goal",
+    "category": "mixed-purpose",
+    "expectedVerdict": "IRRELEVANT",
+    "goal": {
+      "title": "Learn Dynamic Programming",
+      "description": "Understand dynamic programming and practise beginner problems.",
+      "relevant_topics": ["Dynamic programming", "Memoization", "Tabulation"],
+      "subtasks": ["Learn memoization.", "Solve beginner DP problems."],
+      "keywords": ["dynamic programming", "DP", "memoization", "tabulation"]
+    },
+    "page": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/article",
+      "domain": "developer.mozilla.org",
+      "title": "<article> HTML article contents element - HTML | MDN",
+      "description": "",
+      "headings": ["<article> HTML article contents element", "Usage notes", "Examples"],
+      "text": "The article element represents a self-contained composition in a document or site. A document can contain multiple articles, such as blog posts. Each article should typically have a heading. Nested article elements can represent related content such as comments.",
+      "language": "en-US"
+    }
+  },
+  {
+    "id": "mixed-leetcode-two-sum-for-arrays",
+    "category": "partially-relevant",
+    "expectedVerdict": "RELEVANT",
+    "goal": {
+      "title": "Practise array and hash map problems",
+      "description": "Build skill solving beginner array and hash map programming problems.",
+      "relevant_topics": ["Arrays", "Hash maps", "Problem solving"],
+      "subtasks": ["Solve Two Sum.", "Explain the lookup strategy."],
+      "keywords": ["array problems", "hash map lookup", "Two Sum", "complement search"]
+    },
+    "page": {
+      "url": "https://leetcode.com/problems/two-sum/description/",
+      "domain": "leetcode.com",
+      "title": "Two Sum - LeetCode",
+      "description": "",
+      "headings": ["1. Two Sum", "Example 1", "Constraints"],
+      "text": "You are given an array of integers nums and an integer target. Return the indices of the two numbers such that they add up to target. You may assume exactly one solution, and you may not use the same element twice. Return the answer in any order.",
+      "language": "en"
+    }
+  },
+  {
+    "id": "tool-claude-mission-tracker",
+    "category": "tool-relevance",
+    "expectedVerdict": "RELEVANT",
+    "goal": {
+      "title": "Create a mission tracker",
+      "description": "Plan, design, and build a web app to track missions and subtasks.",
+      "relevant_topics": ["Mission tracker", "Web development", "Task tracking"],
+      "subtasks": ["Design data model.", "Build UI.", "Add persistence."],
+      "keywords": ["mission tracker", "goal tracker", "JavaScript", "HTML", "CSS"]
+    },
+    "page": {
+      "url": "https://claude.ai/new",
+      "domain": "claude.ai",
+      "title": "Claude",
+      "description": "Talk with Claude, an AI assistant from Anthropic.",
+      "headings": ["How can I help you today?"],
+      "text": "Claude is a general-purpose AI assistant for writing, brainstorming, coding, planning projects, analyzing documents, and troubleshooting technical problems.",
+      "language": "en"
+    }
+  },
+  {
+    "id": "tool-chatgpt-mission-tracker",
+    "category": "tool-relevance",
+    "expectedVerdict": "RELEVANT",
+    "goal": {
+      "title": "Create a mission tracker",
+      "description": "Plan, design, and build a web app to track missions and subtasks.",
+      "relevant_topics": ["Mission tracker", "Web development", "Task tracking"],
+      "subtasks": ["Design data model.", "Build UI.", "Add persistence."],
+      "keywords": ["mission tracker", "goal tracker", "JavaScript", "HTML", "CSS"]
+    },
+    "page": {
+      "url": "https://chatgpt.com/",
+      "domain": "chatgpt.com",
+      "title": "ChatGPT",
+      "description": "A conversational AI assistant for brainstorming, writing, coding, and learning.",
+      "headings": ["What can I help with?"],
+      "text": "ChatGPT helps you get answers, plan projects, generate and debug code, explain technical concepts, and draft designs.",
+      "language": "en"
+    }
+  },
+  {
+    "id": "supporting-js-tutorial-mission-tracker",
+    "category": "supporting-relevance",
+    "expectedVerdict": "RELEVANT",
+    "goal": {
+      "title": "Create a mission tracker",
+      "description": "Plan, design, and build a web app to track missions and subtasks.",
+      "relevant_topics": ["Mission tracker", "Web development", "Task tracking"],
+      "subtasks": ["Design data model.", "Build UI.", "Add persistence."],
+      "keywords": ["mission tracker", "goal tracker", "JavaScript", "HTML", "CSS"]
+    },
+    "page": {
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript",
+      "domain": "developer.mozilla.org",
+      "title": "JavaScript Tutorial - MDN",
+      "description": "Learn JavaScript fundamentals, DOM updates, events, and localStorage.",
+      "headings": ["DOM manipulation", "Handling events", "Client-side storage"],
+      "text": "This tutorial covers updating the DOM, listening for click and form events, and saving application state in browser localStorage.",
+      "language": "en"
+    }
+  },
+  {
+    "id": "direct-mission-tracker-tutorial",
+    "category": "direct-relevance",
+    "expectedVerdict": "RELEVANT",
+    "goal": {
+      "title": "Create a mission tracker",
+      "description": "Plan, design, and build a web app to track missions and subtasks.",
+      "relevant_topics": ["Mission tracker", "Web development", "Task tracking"],
+      "subtasks": ["Design data model.", "Build UI.", "Add persistence."],
+      "keywords": ["mission tracker", "goal tracker", "JavaScript", "HTML", "CSS"]
+    },
+    "page": {
+      "url": "https://example.dev/guides/build-a-mission-tracker",
+      "domain": "example.dev",
+      "title": "How to Build a Mission Tracker Web App",
+      "description": "Step-by-step walkthrough for building a goal and mission tracker.",
+      "headings": ["Data model", "Checklist UI", "Persisting progress"],
+      "text": "Learn how to structure missions and subtasks, render interactive completion toggles, and store progress locally in your browser.",
+      "language": "en"
+    }
+  },
+  {
+    "id": "tool-claude-physical-goal-irrelevant",
+    "category": "tool-irrelevant",
+    "expectedVerdict": "IRRELEVANT",
+    "goal": {
+      "title": "Drink a glass of water now",
+      "description": "Get up, pour a glass of water, and drink it now.",
+      "relevant_topics": ["Drinking water"],
+      "subtasks": ["Pour and drink a glass of water."],
+      "keywords": ["water", "hydration"]
+    },
+    "page": {
+      "url": "https://claude.ai/new",
+      "domain": "claude.ai",
+      "title": "Claude",
+      "description": "Talk with Claude, an AI assistant from Anthropic.",
+      "headings": ["How can I help you today?"],
+      "text": "Claude is a general-purpose AI assistant for writing, brainstorming, coding, planning projects, analyzing documents, and troubleshooting technical problems.",
+      "language": "en"
+    }
+  },
+  {
+    "id": "irrelevant-music-video-dynamic-programming",
+    "category": "clearly-irrelevant",
+    "expectedVerdict": "IRRELEVANT",
+    "goal": {
+      "title": "Learn Dynamic Programming",
+      "description": "Understand dynamic programming and solve beginner problems.",
+      "relevant_topics": ["Dynamic programming", "Memoization", "Tabulation"],
+      "subtasks": ["Learn memoization.", "Solve beginner problems."],
+      "keywords": ["dynamic programming", "DP", "memoization", "tabulation"]
+    },
+    "page": {
+      "url": "https://www.youtube.com/watch?v=music",
+      "domain": "www.youtube.com",
+      "title": "Official Music Video - The Example Band",
+      "description": "Watch the official music video for the latest single.",
+      "headings": ["Official Music Video"],
+      "text": "Watch the official video and listen to the song. Subscribe for more music videos, live performances, and new releases.",
+      "language": "en"
+    }
+  },
+  {
+    "id": "irrelevant-movie-streaming-mission-tracker",
+    "category": "clearly-irrelevant",
+    "expectedVerdict": "IRRELEVANT",
+    "goal": {
+      "title": "Create a mission tracker",
+      "description": "Plan, design, and build a web app to track missions and subtasks.",
+      "relevant_topics": ["Mission tracker", "Web development", "Task tracking"],
+      "subtasks": ["Design data model.", "Build UI.", "Add persistence."],
+      "keywords": ["mission tracker", "goal tracker", "JavaScript", "HTML", "CSS"]
+    },
+    "page": {
+      "url": "https://stream.example/movies/trending",
+      "domain": "stream.example",
+      "title": "Trending Action Movies to Stream Tonight",
+      "description": "Watch blockbusters, trailers, and weekend movie picks.",
+      "headings": ["Top picks", "New releases"],
+      "text": "Stream the latest action films, browse trailers, and see which movies viewers are watching this weekend.",
+      "language": "en"
+    }
+  }
+]

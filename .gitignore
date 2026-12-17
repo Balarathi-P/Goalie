@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.tsupgrader/
+.github/modernize/.runtime/
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.idea/
+*.tsbuildinfo
